@@ -1,0 +1,35 @@
+/* 1. Le design de la grille (le parent) */
+.cards {
+  display: flex;
+  flex-wrap: wrap; /* Permet aux cartes de passer à la ligne si pas assez de place */
+  justify-content: center;
+}
+
+/* 2. Le design de la carte individuelle */
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  margin: 10px;
+  
+  /* Flex-basis définit la largeur de base, flex-grow permet de remplir l'espace */
+  flex-basis: 250px;
+  flex-grow: 1;
+
+  /* Petit style bonus pour rendre ça joli */
+  background: white;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  border-radius: 5px;
+}
+
+.card img {
+  width: 150px;
+  border-radius: 5px;
+}
+
+.card h3 {
+  flex-grow: 1;
+  padding-left: 20px;
+  font-size: 24px;
+}
